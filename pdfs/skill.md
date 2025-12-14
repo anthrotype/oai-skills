@@ -1,3 +1,8 @@
+---
+name: pdf
+description: Reading, creating, and reviewing PDF documents. Use when you need to read, create, or edit PDF files, convert them to images for visual inspection, or ensure high-quality professional PDF output with polished typography, spacing, and layout.
+---
+
 # PDF reading, creation, and review guidance
 
 ## Reading PDFs

@@ -1,3 +1,8 @@
+---
+name: docx
+description: Reading, creating, and reviewing DOCX documents. Use when you need to read, create, or edit Word documents (.docx files), convert them to PDF for visual review, or ensure high-quality professional document output with consistent typography and formatting.
+---
+
 # DOCX reading, creation, and review guidance
 
 ## Reading DOCXs

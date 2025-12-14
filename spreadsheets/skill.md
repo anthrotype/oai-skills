@@ -1,3 +1,8 @@
+---
+name: spreadsheets
+description: Creating, editing, analyzing, and visualizing spreadsheets (.xlsx, .csv, .tsv). Use when you need to create workbooks with formulas and formatting, read or analyze tabular data, modify existing spreadsheets, visualize data with charts, or recalculate formulas.
+---
+
 # Spreadsheet Skill (Create • Edit • Analyze • Visualize)
 
 Use this skill when you need to work with spreadsheets (.xlsx, .csv, .tsv) to do any of the following:
